@@ -19,6 +19,18 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+
+<style>
+.scene-gallery{background:#f2f5ed;color:#233a31;padding:clamp(40px,6vw,84px) 0}
+.scene-gallery h2{font-size:clamp(1.45rem,3.2vw,2.3rem);line-height:1.35;margin:0 0 .5em}
+.scene-gallery .scene-lead{margin:0 0 1.5rem;line-height:1.7;max-width:62ch}
+.scene-gallery .scene-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,2vw,26px)}
+.scene-gallery figure{margin:0;min-width:0}
+.scene-gallery img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:2px}
+.scene-gallery figcaption{font-size:.9rem;line-height:1.5;padding-top:.5rem}
+.scene-gallery .scene-credit{font-size:.76rem;line-height:1.6;margin-top:1.2rem;opacity:.82}
+@media(max-width:720px){.scene-gallery .scene-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
 </head>
 <body>
 <p class="demo">架空のセミナーによるデザイン制作例です</p>
@@ -192,6 +204,13 @@
       <img src="images/venue.webp" width="1536" height="1024" alt="白い壁に植栽のある、小さな公民館の外観" loading="lazy" decoding="async">
     </div>
   </section>
+
+<section class="scene-gallery" aria-labelledby="scene-gallery-heading"><div class="wrap"><h2 id="scene-gallery-heading">教室では、こんなふうに練習します</h2><p class="scene-lead">お持ちのスマートフォンで試します。操作が止まったら、画面を見ながら一緒に確認します。</p><div class="scene-grid">
+<figure><img src="images/detail-phone-hands.webp" alt="自分のスマートフォンで操作を練習" width="758" height="502" loading="lazy" decoding="async"><figcaption>自分のスマートフォンで操作を練習</figcaption></figure>
+<figure><img src="images/detail-classroom.webp" alt="少人数で使う学習室" width="758" height="502" loading="lazy" decoding="async"><figcaption>少人数で使う学習室</figcaption></figure>
+<figure><img src="images/detail-guided-practice.webp" alt="画面を見ながら一緒に操作を確認" width="758" height="502" loading="lazy" decoding="async"><figcaption>画面を見ながら一緒に操作を確認</figcaption></figure>
+<figure><img src="images/detail-practice-desk.webp" alt="試した手順をメモする机" width="758" height="502" loading="lazy" decoding="async"><figcaption>試した手順をメモする机</figcaption></figure>
+</div><p class="scene-credit">このセクションの写真は架空の制作例に合わせたAI生成イメージです。</p></div></section>
 
   <section class="sec tint" id="faq">
     <div class="wrap">
