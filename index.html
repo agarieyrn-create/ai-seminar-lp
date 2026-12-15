@@ -40,7 +40,14 @@ h1,h2,h3{line-break:strict;text-wrap:balance;overflow-wrap:anywhere}
 a.pf-home{font:500 13px/1.5 system-ui,sans-serif;text-decoration:underline;text-underline-offset:4px}
 @media(max-width:720px){.pf-path{justify-content:flex-start;gap:5px 16px;font-size:14px}.pf-path a:has(img){width:100%}.pf-path a img{width:25%;max-width:100px}h1,h2,h3{word-break:normal}html{scroll-padding-top:80px}}
 </style>
-</head>
+<style>
+.pf-path{background:#fff9f5;color:#713e37;padding:clamp(18px,3vw,38px) 5%;gap:10px clamp(22px,5vw,90px);font-family:serif}
+.pf-path a:not(.pf-home){font-size:clamp(14px,1.35vw,18px);min-height:48px;line-height:1.6;letter-spacing:.025em}
+.pf-path a img{width:clamp(90px,11vw,160px);}
+.pf-path a:focus-visible,.pf-home:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+@media(max-width:720px){.pf-path{gap:6px 18px}.pf-path a img{width:23%;max-width:78px}.pf-path a:not(.pf-home){font-size:14px}.pf-path a:has(img)+a:has(img){padding-top:8px;border-top:1px solid #8884}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1!important;transform:none!important;transition:none!important}html{scroll-behavior:auto!important}}
+</style></head>
 <body>
 <p class="demo">架空のセミナーによるデザイン制作例です</p>
 <header>
@@ -76,9 +83,9 @@ a.pf-home{font:500 13px/1.5 system-ui,sans-serif;text-decoration:underline;text-
       </div>
     </div>
   </section>
-<div class="pf-path"><a href="#demo"><img src="images/phone.webp" alt="" loading="lazy" decoding="async">スマホでの体験例 →</a>
-<a href="#schedule"><img src="images/hero.webp" alt="" loading="lazy" decoding="async">全3回の日程 →</a>
-<a class="pf-home" href="https://agarieyrn-create.github.io/#work-ai-seminar-lp">← 制作実績一覧に戻る</a></div>
+<div class="pf-path"><a href="#demo"><img src="images/phone.webp" alt="" loading="lazy" decoding="async">声で質問する方法を見る →</a>
+<a href="#schedule"><img src="images/hero.webp" alt="" loading="lazy" decoding="async">全3回・各90分の内容 →</a>
+</div>
 
 
   <section class="sec demo-sec" id="demo">
